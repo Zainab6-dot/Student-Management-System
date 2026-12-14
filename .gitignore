@@ -1,0 +1,10 @@
+students.json
+students.csv
+attendance.csv
+new_students.csv
+new_grades.csv
+new_attendance.csv
+imported_students.csv
+
+__pycache__/
+*.pyc
